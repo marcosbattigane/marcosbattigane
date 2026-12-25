@@ -93,14 +93,21 @@ Soy estudiante de **Ingeniería en Sistemas de Información** en la **Universida
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=marcosbattigane&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcosbattigane&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=marcosbattigane&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estadísticas de GitHub" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=marcosbattigane&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 
 <br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=marcosbattigane&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
 
 <br/><br/>
+
+<img width="100%" src="https://ghchart.rshah.org/58a6ff/marcosbattigane" alt="Mapa de contribuciones" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=90&section=footer" alt="Footer" />
+
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=marcosbattigane&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad" />
 
