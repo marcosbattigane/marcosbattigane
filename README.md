@@ -1,22 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=175&section=header&text=Marcos%20Battigane&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Ingenier%C3%ADa%20en%20Sistemas%20de%20Informaci%C3%B3n%20%C2%B7%20UTN%20FRC&descAlignY=60&descSize=16" alt="Banner" />
+<h1>Hola, Soy Marcos Battigane</h1>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Backend+%C2%B7+Clean+Architecture+%C2%B7+Testing;Python+%7C+Java+21+%7C+Node.js+%7C+SQL;C%C3%B3rdoba%2C+Argentina" alt="Typing SVG" />
-</a>
+<p><strong>Estudiante de Ingeniería en Sistemas de Información @ UTN FRC</strong><br/>Córdoba, Argentina</p>
 
-<br/>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Desarrollo+Full+Stack+%C2%B7+Backend+%26+Frontend;Python+%7C+Java+21+%7C+React.js+%7C+Node.js+%7C+SQL;Clean+Architecture+%C2%B7+POO+%C2%B7+Testing" alt="Typing SVG" /></a>
 
-<a href="https://linkedin.com/in/TU_LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:TU_EMAIL">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/marcosbattigane">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<br/><br/>
+
+<a href="www.linkedin.com/in/marcos-battigane-94344a283"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:marcosbattigane@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://github.com/marcosbattigane"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
 
@@ -28,34 +20,69 @@
 
 ## Sobre mí
 
-Soy estudiante de **Ingeniería en Sistemas de Información** en la **Universidad Tecnológica Nacional (FRC)**, Córdoba. Me enfoco en construir software mantenible, con énfasis en arquitectura limpia, backend, bases de datos relacionales y testing automatizado.
+Soy estudiante de **Ingeniería en Sistemas de Información** en la **Universidad Tecnológica Nacional – Facultad Regional Córdoba (UTN FRC)**. Me enfoco en **desarrollo full stack**, combinando una base sólida en backend, bases de datos relacionales y programación orientada a objetos con interfaces web claras y funcionales.
 
-| Área | Enfoque actual |
+Me interesa entender cómo funcionan los sistemas por debajo —desde la arquitectura del software y el modelado de datos hasta los fundamentos de sistemas operativos— y aplicar buenas prácticas para escribir código legible, mantenible y fácil de testear. Actualmente sigo sumando experiencia construyendo proyectos académicos y personales con **Python**, **Java**, **JavaScript/Node.js**, **React.js** y **SQL**.
+
+| Área | Enfoque y conocimientos |
 | :--- | :--- |
-| **Backend & APIs** | Desarrollo de servicios y APIs REST con **Java 21 (Spring Boot)**, **Node.js (Express)** y **Python**. |
-| **Arquitectura** | Separación de capas, **Clean Architecture**, repositorios de dominio y código modular. |
-| **Datos & Persistencia** | Modelado relacional, SQL Server, SQLite y ORM (**JPA/Hibernate**, **Sequelize**). |
-| **Calidad & Entorno** | Tests automatizados (**pytest**, **JUnit 5**), linting (**Ruff**), **Windows 11 + WSL (Zsh)**. |
+| **Desarrollo Full Stack** | Construcción de aplicaciones web de punta a punta con **React.js**, **HTML**, **CSS**, **JavaScript**, **Node.js (Express)**, **Java (Spring Boot)** y **Python**. |
+| **Arquitectura y POO** | Diseño modular, **Programación Orientada a Objetos**, separación de capas, **Clean Architecture** y repositorios de dominio. |
+| **Bases de datos** | Modelado relacional, consultas y optimización en **SQL Server** y **SQLite**, e integración con ORM (**JPA/Hibernate**, **Sequelize**). |
+| **Calidad y fundamentos** | Control de versiones con **Git/GitHub**, testing automatizado (**pytest**, **JUnit 5**), linting (**Ruff**) y fundamentos de **Sistemas Operativos**. |
+
+<br/>
+
+## Formación
+
+- **Universidad Tecnológica Nacional – Facultad Regional Córdoba (UTN FRC)**  
+  Ingeniería en Sistemas de Información · *En curso (Actualidad)*
+
+- **Colegio Secundario Instituto Jesuita Sagrada Familia**  
+  Educación Secundaria · *2017 – 2022*
 
 <br/>
 
 ## Stack tecnológico
 
-<div align="center">
+### Lenguajes
 
-<img src="https://skillicons.dev/icons?i=py,java,spring,js,nodejs,express,bash,sqlite,hibernate,maven,git,postman,vscode,idea,linux" alt="Stack principal" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,bash" alt="Lenguajes" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
 
-<br/><br/>
+### Herramientas y frameworks
 
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
-<img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
-<img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
-<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />
-<img src="https://img.shields.io/badge/WSL-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="WSL" />
-<img src="https://img.shields.io/badge/Zsh_%2F_Powerlevel10k-181717?style=flat-square&logo=zsh&logoColor=white" alt="Zsh" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,hibernate,maven,sqlite,git,github,postman,vscode,idea" alt="Herramientas y frameworks" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
+  <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
+  <img src="https://img.shields.io/badge/POO_%2F_OOP-1f6feb?style=flat-square&logo=codeforces&logoColor=white" alt="POO" />
+</p>
 
-</div>
+### Sistemas operativos
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows" alt="Sistemas operativos" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+</p>
 
 <br/>
 
@@ -73,21 +100,17 @@ Soy estudiante de **Ingeniería en Sistemas de Información** en la **Universida
         <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
       </p>
       <a href="https://github.com/marcosbattigane/app_estadisticas"><b>Ver repositorio →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>☕ Próximo proyecto destacado</h3>
-      <p>Espacio listo para destacar un TP integrador o API REST en <b>Java 21 + Spring Boot</b> o <b>Node.js + Express</b>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/JPA/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" />
-      </p>
-      <a href="https://github.com/marcosbattigane?tab=repositories"><b>Ver repositorios →</b></a>
+    marcosbattigane?tab=repositories"><b>Ver repositorios →</b></a>
     </td>
   </tr>
 </table>
 
 <br/>
+
+## Objetivos
+
+- 🎯 Tengo como objetivo poder aprender y enfocarme sobre las distintas tecnologias, software, diseño e implementacion de sistemas informaticos, participar en distintos proyectos y poder recibirme como ingeniero
+
 
 ## Actividad y estadísticas
 
@@ -105,12 +128,3 @@ Soy estudiante de **Ingeniería en Sistemas de Información** en la **Universida
 <img width="100%" src="https://ghchart.rshah.org/58a6ff/marcosbattigane" alt="Mapa de contribuciones" />
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=90&section=footer" alt="Footer" />
-
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=marcosbattigane&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad" />
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=90&section=footer" alt="Footer" />
