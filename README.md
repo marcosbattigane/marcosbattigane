@@ -22,7 +22,8 @@
 
 Soy estudiante de **Ingeniería en Sistemas de Información** en la **Universidad Tecnológica Nacional – Facultad Regional Córdoba (UTN FRC)**. Me enfoco en **desarrollo full stack**, combinando una base sólida en backend, bases de datos relacionales y programación orientada a objetos con interfaces web claras y funcionales.
 
-Me interesa entender cómo funcionan los sistemas por debajo —desde la arquitectura del software y el modelado de datos hasta los fundamentos de sistemas operativos— y aplicar buenas prácticas para escribir código legible, mantenible y fácil de testear. Actualmente sigo sumando experiencia construyendo proyectos académicos y personales con **Python**, **Java**, **JavaScript/Node.js**, **React.js** y **SQL**.
+Me interesa entender cómo funcionan los sistemas por debajo, desde la arquitectura del software y el modelado de datos hasta los fundamentos de sistemas operativos, y aplicar buenas prácticas para escribir código legible, mantenible y fácil de testear. Actualmente sigo sumando experiencia construyendo proyectos académicos y personales con **Python**, **Java**, **JavaScript/Node.js**, **React.js** y **SQL**.
+
 
 | Área | Enfoque y conocimientos |
 | :--- | :--- |
@@ -35,11 +36,12 @@ Me interesa entender cómo funcionan los sistemas por debajo —desde la arquite
 
 ## Formación
 
-- **Universidad Tecnológica Nacional – Facultad Regional Córdoba (UTN FRC)**  
+- **Universidad Tecnológica Nacional, Facultad Regional Córdoba (UTN FRC)**  
   Ingeniería en Sistemas de Información · *En curso (Actualidad)*
 
 - **Colegio Secundario Instituto Jesuita Sagrada Familia**  
-  Educación Secundaria · *2017 – 2022*
+  Educación Secundaria, Bachiller en Humanidades y Ciencias Sociales · *2017 - 2022*
+
 
 <br/>
 
@@ -90,7 +92,7 @@ Me interesa entender cómo funcionan los sistemas por debajo —desde la arquite
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>📊 StatsPro</h3>
       <p>Aplicación de estadísticas de básquet desarrollada en Python con enfoque en <b>Clean Architecture</b>, repositorios de dominio y persistencia local.</p>
       <p>
@@ -100,10 +102,10 @@ Me interesa entender cómo funcionan los sistemas por debajo —desde la arquite
         <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
       </p>
       <a href="https://github.com/marcosbattigane/app_estadisticas"><b>Ver repositorio →</b></a>
-    marcosbattigane?tab=repositories"><b>Ver repositorios →</b></a>
     </td>
   </tr>
 </table>
+
 
 <br/>
 
