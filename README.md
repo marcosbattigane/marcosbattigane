@@ -101,7 +101,7 @@ Me interesa entender cómo funcionan los sistemas por debajo, desde la arquitect
         <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
         <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
       </p>
-      <a href="https://github.com/marcosbattigane/app_estadisticas"><b>Ver repositorio →</b></a>
+      <a href="https://github.com/Stack-dos/app_estadisticas"><b>Ver repositorio →</b></a>
     </td>
   </tr>
 </table>
